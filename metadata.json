@@ -1,0 +1,6 @@
+{
+  "name": "The Last Frontier — Blackwater County",
+  "description": "An explorable 1926 Western frontier 3D city environment featuring Blackwater County with standalone free-flying inspection camera and PlayCanvas-compatible GLB export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
